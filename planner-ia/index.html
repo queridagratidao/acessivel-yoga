@@ -97,6 +97,22 @@ body.encerrada .btn.ck{pointer-events:none;opacity:.45}
 @keyframes pula{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-6px)}}
 .depois{text-align:center;font-size:14px;color:var(--suave);margin-top:10px;line-height:1.5}
 @media(max-width:420px){.flut{font-size:12.5px;gap:6px;padding:8px 8px 8px 14px}}
+
+#saida{position:fixed;inset:0;z-index:60;background:rgba(20,28,18,.62);display:none;align-items:center;justify-content:center;padding:20px}
+#saida.on{display:flex}
+#saida .cx{background:var(--creme);border-radius:24px;max-width:460px;width:100%;padding:34px 28px 26px;text-align:center;position:relative;box-shadow:0 30px 60px rgba(0,0,0,.35);animation:sobe .35s ease}
+@keyframes sobe{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+#saida .x{position:absolute;right:14px;top:10px;background:none;border:0;font-size:30px;line-height:1;color:var(--suave);cursor:pointer}
+#saida .eb{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ouro-esc);font-weight:700}
+#saida h3{font-family:'Playfair Display',serif;font-size:28px;line-height:1.2;color:var(--verde);margin:10px 0 10px}
+#saida p.t{color:var(--suave);font-size:16px;margin-bottom:16px}
+#saida .pz{font-family:'Playfair Display',serif;font-size:54px;color:var(--verde);line-height:1}
+#saida .de{color:var(--suave);text-decoration:line-through;font-size:16px}
+#saida ul{list-style:none;text-align:left;margin:16px auto 20px;max-width:340px}
+#saida li{font-size:15px;padding:6px 0 6px 26px;position:relative;border-bottom:1px solid rgba(0,0,0,.06)}
+#saida li:before{content:"✓";position:absolute;left:4px;color:var(--ouro-esc);font-weight:700}
+#saida .btn{display:block;width:100%}
+#saida .nao{display:inline-block;margin-top:14px;font-size:14px;color:var(--suave);background:none;border:0;text-decoration:underline;cursor:pointer}
 </style>
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2827962237501729');fbq('track','PageView');fbq('track','ViewContent',{content_name:'Acessivel Yoga Planner IA',content_category:'curso',value:97,currency:'BRL'});</script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2827962237501729&ev=PageView&noscript=1"></noscript>
@@ -212,6 +228,52 @@ body.encerrada .btn.ck{pointer-events:none;opacity:.45}
   </div>
 </section>
 
+
+<div id="saida" role="dialog" aria-modal="true" aria-labelledby="saida-t">
+  <div class="cx">
+    <button class="x" aria-label="Fechar" data-fecha>×</button>
+    <p class="eb">Espera, antes de você ir</p>
+    <h3 id="saida-t">Se 1 ano parece muito agora, comece com 6 meses</h3>
+    <p class="t">Pratique yoga no seu tempo, a partir de 10 minutos por dia, por um valor ainda menor.</p>
+    <p class="pz">R$ 47</p>
+    <p class="t" style="margin:6px 0 0">pagamento único · cartão, boleto ou Pix</p>
+    <ul>
+      <li>6 meses de acesso ao Acessível Yoga</li>
+      <li>Aulas gravadas por nível e por tempo</li>
+      <li>Sala de aula na Hotmart e grupo VIP da turma</li>
+      <li>7 dias de garantia</li>
+    </ul>
+    <a class="btn" id="ck47" href="https://pay.hotmart.com/U104666125L?off=ery1synj&checkoutMode=10" target="_blank" rel="noopener">Quero começar com 6 meses</a>
+    <button class="nao" data-fecha>Agora não</button>
+  </div>
+</div>
+<script>
+(function(){
+ var box=document.getElementById('saida'),visto=false,saiu=false;
+ function lido(){try{return sessionStorage.getItem('ay47')==='1'}catch(e){return visto}}
+ function marca(){visto=true;try{sessionStorage.setItem('ay47','1')}catch(e){}}
+ function abre(motivo){if(saiu||lido())return;marca();box.classList.add('on');if(typeof fbq==='function')fbq('trackCustom','PopupSaida47',{motivo:motivo});}
+ function fecha(){box.classList.remove('on');}
+ box.querySelectorAll('[data-fecha]').forEach(function(b){b.addEventListener('click',fecha)});
+ box.addEventListener('click',function(e){if(e.target===box)fecha();});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')fecha();});
+ var q=location.search.substring(1),ck=document.getElementById('ck47');
+ if(q)ck.href+='&'+q;
+ ck.addEventListener('click',function(){if(typeof fbq==='function')fbq('track','InitiateCheckout',{content_name:'Acessivel Yoga 6 meses',value:47,currency:'BRL',num_items:1});});
+ document.querySelectorAll('a.ck').forEach(function(a){a.addEventListener('click',function(){saiu=true;})});
+ /* computador: o mouse sai pelo topo da janela */
+ document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<=0&&Date.now()-t0>8000)abre('mouse');});
+ /* celular: rolagem rápida para cima depois de já ter descido bastante */
+ var t0=Date.now(),ly=window.scrollY,lt=Date.now(),maxY=0;
+ window.addEventListener('scroll',function(){var y=window.scrollY,t=Date.now();maxY=Math.max(maxY,y);
+  if(maxY>1200&&ly-y>250&&t-lt<350&&t-t0>15000)abre('rolagem');ly=y;lt=t;},{passive:true});
+ /* celular: botão voltar */
+ if(window.matchMedia('(pointer:coarse)').matches&&history.pushState){
+  try{history.pushState({ay:1},'');}catch(e){}
+  window.addEventListener('popstate',function(){if(!lido()&&!saiu){abre('voltar');try{history.pushState({ay:1},'');}catch(e){}}else{history.back();}});
+ }
+})();
+</script>
 <footer><p>Querida Gratidão · Amanda Moraes · @queridagratidaoyoga</p><p>O yoga não substitui tratamento médico ou psicológico.</p></footer>
 <script>
 var CHECKOUT='https://pay.hotmart.com/J104666129D?off=qukbjx40&checkoutMode=10';
