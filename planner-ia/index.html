@@ -98,14 +98,15 @@ body.encerrada .btn.ck{pointer-events:none;opacity:.45}
 .depois{text-align:center;font-size:14px;color:var(--suave);margin-top:10px;line-height:1.5}
 @media(max-width:420px){.flut{font-size:12.5px;gap:6px;padding:8px 8px 8px 14px}}
 </style>
-<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2827962237501729');fbq('track','PageView');fbq('track','ViewContent',{content_name:'oferta-aulao'});</script>
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2827962237501729');fbq('track','PageView');fbq('track','ViewContent',{content_name:'Acessivel Yoga Planner IA',content_category:'curso',value:97,currency:'BRL'});</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2827962237501729&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
 
 <section id="hero">
   <div class="wrap">
     <p class="marca">Amanda Moraes | Yoga e autoconhecimento</p>
-    <p class="nome">Acessível Yoga</p>
+    <p class="nome"><img src="logo-ay-claro.png" alt="Acessível Yoga" style="height:86px;display:block;margin:0 auto"></p>
     <h1>Comece a construir quem você quer ser <em>em 2027.</em></h1>
     <p class="sub">1 ano inteiro de yoga, a partir de 10 minutos por dia, com um planner feito com IA que encaixa a prática nos momentos livres da sua rotina. Mais controle mental, emocional, físico e espiritual, sem mudar o seu dia.</p>
     <a class="btn" href="#oferta">Quero o Acessível Yoga</a>
@@ -218,7 +219,11 @@ var q=location.search.substring(1);
 document.querySelectorAll('a.ck').forEach(function(a){
  if(CHECKOUT.indexOf('http')!==0){a.href='#oferta';return;}
  a.href=CHECKOUT+(q?(CHECKOUT.indexOf('?')>-1?'&':'?')+q:'');a.target='_blank';a.rel='noopener';
- a.addEventListener('click',function(){if(typeof fbq==='function')fbq('track','InitiateCheckout');});});
+ a.addEventListener('click',function(){if(typeof fbq==='function')fbq('track','InitiateCheckout',{content_name:'Acessivel Yoga Planner IA',value:97,currency:'BRL',num_items:1});});});
+/* AddToCart: clique em qualquer botão que leva para a oferta, ou quando a pessoa chega na oferta (uma vez) */
+var atc=false;function addCart(origem){if(atc||typeof fbq!=='function')return;atc=true;fbq('track','AddToCart',{content_name:'Acessivel Yoga Planner IA',content_type:'product',value:97,currency:'BRL',origem:origem});}
+document.querySelectorAll('a[href="#oferta"]').forEach(function(a){a.addEventListener('click',function(){addCart('botao');});});
+(function(){var o=document.getElementById('oferta');if(o&&'IntersectionObserver' in window){new IntersectionObserver(function(e){if(e[0].isIntersecting)addCart('rolou-ate-oferta');},{threshold:.5}).observe(o);}})();
 </script>
 </body>
 </html>
