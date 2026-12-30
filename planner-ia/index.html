@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acessível Yoga · 1 ano de yoga com planner feito com IA</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--creme:#faf8f4;--claro:#eef3ec;--verde:#4a6741;--fundo:#2f4229;--ouro:#c8a96e;--ouro2:#f5e6cc;--ouro-esc:#a8833a;--texto:#2c2c2c;--suave:#5f5c56;--linha:#e6e0d4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Lato',sans-serif;color:var(--texto);background:var(--creme);line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500;line-height:1.2}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+section{padding:84px 0}
+.btn{display:inline-block;background:var(--ouro-esc);color:#fff;text-decoration:none;font-weight:700;padding:18px 34px;border-radius:999px;font-size:17px;transition:transform .15s,filter .15s;box-shadow:0 8px 24px rgba(47,66,41,.2);text-align:center}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.bar{position:sticky;top:0;z-index:20;background:var(--ouro2);color:#5c4510;text-align:center;padding:10px 16px;font-size:15px}
+.bar .cd{display:inline-flex;gap:5px;margin-left:8px;font-weight:700;font-variant-numeric:tabular-nums}
+.bar .cd span{background:#fff;border-radius:6px;padding:0 7px}
+#hero{background:var(--fundo);color:var(--creme);padding:52px 0 92px;text-align:center}
+.marca{font-size:12px;letter-spacing:.28em;text-transform:uppercase;opacity:.75;margin-bottom:56px}
+.nome{font-family:'Playfair Display',serif;font-size:22px;color:var(--ouro);margin-bottom:20px}
+#hero h1{font-size:clamp(32px,5.2vw,56px);max-width:860px;margin:0 auto 24px}
+#hero h1 em{color:#e6cf9f}
+#hero .sub{max-width:640px;margin:0 auto 38px;font-size:19px;opacity:.9}
+#hero .info{margin-top:20px;font-size:15px;opacity:.75}
+h2.t{font-size:clamp(28px,3.8vw,42px);text-align:center;max-width:780px;margin:0 auto 14px}
+.lead{text-align:center;max-width:660px;margin:0 auto 46px;color:var(--suave)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--linha);border-radius:18px;padding:28px 22px}
+.card .ic{font-size:30px;margin-bottom:10px}
+.card h3{font-size:21px;margin-bottom:8px;color:var(--verde)}
+.card p{font-size:15.5px;color:var(--suave)}
+#ia{background:var(--fundo);color:var(--creme)}
+.ia{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:center}
+.ia .tag{font-family:'Playfair Display',serif;font-size:54px;color:var(--ouro);line-height:1;margin-bottom:14px}
+.ia h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:18px}
+.ia p{opacity:.9;margin-bottom:14px}
+.passos{display:grid;gap:14px}
+.passo{background:rgba(250,248,244,.07);border:1px solid rgba(200,169,110,.3);border-radius:16px;padding:20px 22px;display:flex;gap:18px;align-items:flex-start}
+.passo .n{flex:none;width:38px;height:38px;border-radius:50%;background:var(--ouro-esc);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.passo b{display:block;font-family:'Playfair Display',serif;font-size:19px;margin-bottom:4px;color:#e6cf9f}
+.passo span{font-size:15.5px;opacity:.88}
+#bonus{background:var(--claro)}
+.selo-b{display:table;margin:0 auto 16px;background:var(--ouro2);color:#7a5a20;font-weight:700;font-size:14px;border-radius:99px;padding:6px 16px}
+.etapas{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.etapa{background:var(--creme);border-radius:18px;padding:24px 20px}
+.etapa .n{font-family:'Playfair Display',serif;font-size:38px;color:var(--ouro-esc);line-height:1}
+.etapa h3{font-size:20px;margin:8px 0}
+.etapa p{font-size:15px;color:var(--suave)}
+.frase{font-family:'Playfair Display',serif;font-style:italic;font-size:21px;text-align:center;color:var(--verde);margin-top:34px}
+#eu .hist{display:grid;grid-template-columns:4fr 7fr;gap:48px;align-items:center}
+#eu img{width:100%;border-radius:18px;box-shadow:0 18px 40px rgba(47,66,41,.15)}
+#eu h2{font-size:clamp(26px,3.2vw,36px);margin-bottom:16px}
+#eu p{margin-bottom:12px;color:var(--suave)}
+#oferta{background:var(--fundo);color:var(--creme);text-align:center}
+#oferta h2{font-size:clamp(28px,3.8vw,42px);margin-bottom:10px}
+#oferta .fr{font-family:'Playfair Display',serif;font-style:italic;font-size:20px;color:#e6cf9f;margin-bottom:36px}
+.card-of{background:var(--creme);color:var(--texto);max-width:480px;margin:0 auto;border-radius:22px;padding:38px 30px;text-align:left}
+.card-of .prod{font-family:'Playfair Display',serif;font-size:24px;color:var(--verde);text-align:center}
+.card-of .acc{text-align:center;color:var(--suave);margin-bottom:10px}
+.card-of .de{text-align:center;text-decoration:line-through;color:var(--suave)}
+.card-of .por{text-align:center;font-family:'Playfair Display',serif;font-size:58px;color:var(--verde);line-height:1.1}
+.card-of .parc{text-align:center;color:var(--suave);margin-bottom:22px}
+.inc{list-style:none;margin-bottom:24px}
+.inc li{padding:10px 0 10px 30px;border-top:1px solid var(--linha);position:relative;font-size:15.5px}
+.inc li:before{content:"✓";position:absolute;left:4px;color:var(--verde);font-weight:700}
+.inc li.b:before{content:"🎁";left:0}
+.inc li s{color:var(--suave);font-size:14px}
+.card-of .btn{display:block;width:100%}
+.prazo{text-align:center;font-size:14px;font-weight:700;color:var(--ouro-esc);margin-top:12px}
+.garantia{display:flex;gap:16px;align-items:flex-start;margin-top:24px;padding-top:22px;border-top:1px solid var(--linha);font-size:15px;color:var(--suave)}
+.selo{flex:none;width:58px;height:58px;border-radius:50%;border:2px solid var(--ouro-esc);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;color:var(--ouro-esc);font-size:13px;line-height:1.05;text-align:center}
+#faq{background:var(--claro)}
+.faq{max-width:760px;margin:0 auto}
+details{background:var(--creme);border-radius:14px;margin-bottom:12px;padding:0 24px}
+summary{cursor:pointer;list-style:none;padding:20px 30px 20px 0;font-weight:700;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:0;top:15px;font-size:24px;color:var(--ouro-esc);font-weight:400}
+details[open] summary:after{content:"–"}
+details p{padding:0 0 22px;color:var(--suave)}
+#final{text-align:center;padding:76px 0}
+#final h2{font-size:clamp(26px,3.4vw,38px);max-width:700px;margin:0 auto 28px}
+footer{background:var(--fundo);color:var(--creme);text-align:center;padding:28px 24px;font-size:13px}
+footer p{opacity:.7}
+body.encerrada .btn.ck{pointer-events:none;opacity:.45}
+@media(max-width:900px){.cards,.etapas{grid-template-columns:1fr 1fr}.ia,#eu .hist{grid-template-columns:1fr;gap:32px}#eu img{max-width:320px;margin:0 auto}}
+@media(max-width:520px){body{font-size:16px}section{padding:60px 0}.cards,.etapas{grid-template-columns:1fr}.marca{margin-bottom:40px}.btn{padding:17px 24px}}
+.cdof{display:inline-block;background:var(--ouro2);color:#5c4510;border-radius:99px;padding:8px 18px;font-size:15px;margin:-14px 0 30px}.cdof .cd{display:inline-flex;gap:5px;margin-left:6px;font-weight:700;font-variant-numeric:tabular-nums}.cdof .cd span{background:#fff;border-radius:6px;padding:0 6px}
+.flut{position:fixed;left:50%;bottom:18px;transform:translateX(-50%) translateY(140%);z-index:30;display:flex;align-items:center;gap:10px;background:var(--fundo);color:var(--creme);text-decoration:none;border-radius:99px;padding:10px 12px 10px 18px;box-shadow:0 10px 30px rgba(0,0,0,.28);font-size:14px;transition:transform .4s;white-space:nowrap}
+.flut.on{transform:translateX(-50%) translateY(0);animation:pula 2.4s ease-in-out infinite}
+.flut b{font-variant-numeric:tabular-nums;color:#e6cf9f}
+.flut span.ir{background:var(--ouro-esc);color:#fff;border-radius:99px;padding:6px 12px;font-weight:700}
+@keyframes pula{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-6px)}}
+.depois{text-align:center;font-size:14px;color:var(--suave);margin-top:10px;line-height:1.5}
+@media(max-width:420px){.flut{font-size:12.5px;gap:6px;padding:8px 8px 8px 14px}}
+</style>
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2827962237501729');fbq('track','PageView');fbq('track','ViewContent',{content_name:'oferta-aulao'});</script>
+</head>
+<body>
+
+<section id="hero">
+  <div class="wrap">
+    <p class="marca">Amanda Moraes | Yoga e autoconhecimento</p>
+    <p class="nome">Acessível Yoga</p>
+    <h1>Comece a construir quem você quer ser <em>em 2027.</em></h1>
+    <p class="sub">1 ano inteiro de yoga, a partir de 10 minutos por dia, com um planner feito com IA que encaixa a prática nos momentos livres da sua rotina. Mais controle mental, emocional, físico e espiritual, sem mudar o seu dia.</p>
+    <a class="btn" href="#oferta">Quero o Acessível Yoga</a>
+    <p class="info">1 ano de acesso · 7 dias de garantia</p>
+  </div>
+</section>
+
+<section id="diferente">
+  <div class="wrap">
+    <h2 class="t">O que o Acessível Yoga tem de diferente</h2>
+    <p class="lead">Não é mais um curso para assistir e esquecer. Ele foi pensado para caber na vida real.</p>
+    <div class="cards">
+      <div class="card"><div class="ic">⏱</div><h3>Aulas a partir de 10 minutos</h3><p>Pranayamas, posturas, meditações e aulas completas curtas, para os dias corridos.</p></div>
+      <div class="card"><div class="ic">🤖</div><h3>Planner com IA</h3><p>Você conta como é a sua rotina e a IA encaixa o yoga nos seus momentos livres.</p></div>
+      <div class="card"><div class="ic">🏆</div><h3>Desafios e vitórias</h3><p>Um desafio novo por mês e uma provinha mensal. Acertou 70%, ganha um presente surpresa.</p></div>
+      <div class="card"><div class="ic">💬</div><h3>Você tem apoio</h3><p>Suporte nos comentários das aulas, por e-mail e no grupo VIP da turma.</p></div></div>
+  </div>
+</section>
+
+<section id="ia">
+  <div class="wrap ia">
+    <div>
+      <div class="tag">Planner com IA</div>
+      <h2>Nunca mais fique sem saber o que praticar.</h2>
+      <p>Cada rotina é diferente. Por isso, cada aluno recebe um plano só seu: você responde algumas perguntas sobre o seu dia a dia, e a inteligência artificial monta a sua prática nos horários em que você está livre. Nada muda na sua rotina. Você só insere o yoga onde ele cabe.</p>
+    </div>
+    <div class="passos">
+      <div class="passo"><div class="n">1</div><div><b>Você conta a sua rotina</b><span>Os dias e o tempo livre que você tem, mesmo que mude toda semana.</span></div></div>
+      <div class="passo"><div class="n">2</div><div><b>A IA organiza a sua semana</b><span>Indica o módulo e o tempo de aula de cada dia, sempre com folga no seu tempo livre.</span></div></div>
+      <div class="passo"><div class="n">3</div><div><b>Você recebe o seu planner</b><span>Pronto, em PDF, para abrir e praticar.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="bonus">
+  <div class="wrap">
+    <h2 class="t">Esta chance pode não aparecer duas vezes</h2>
+    <p class="lead">Todo começo de ano nós prometemos mudar de vida, e a vontade passa antes de fevereiro. Desta vez, comece com algo que cabe no seu dia: 10 minutos de yoga, no horário que você tem livre.</p>
+    <div class="etapas">
+      <div class="etapa"><div class="n">🌙</div><h3>Corpo</h3><p>Mais disposição, flexibilidade e força, e noites de sono mais tranquilas.</p></div>
+      <div class="etapa"><div class="n">🧠</div><h3>Mente</h3><p>Mais foco e mais recursos para lidar com a ansiedade e o estresse do dia a dia.</p></div>
+      <div class="etapa"><div class="n">💛</div><h3>Emoções</h3><p>Mais paciência e calma para responder em vez de reagir.</p></div>
+      <div class="etapa"><div class="n">🤝</div><h3>Relações</h3><p>Mais autoconhecimento para se relacionar melhor com quem está ao seu redor.</p></div>
+    </div>
+    <p class="frase">Mente, corpo, espírito, emoções, ações e relações: tudo é trabalhado dentro do Acessível Yoga.</p>
+  </div>
+</section>
+
+<section id="oferta">
+  <div class="wrap">
+    <h2>1 ano inteiro de yoga</h2>
+    <p class="fr">Mais barato que um salgado por mês.</p>
+    <div class="cdof">⏳ Esta oferta pode mudar a qualquer momento. Aproveite enquanto o valor não volta ao normal.</div>
+    <div class="card-of">
+      <p class="prod">Acessível Yoga · Plano Anual</p>
+      <p class="acc">1 ano de acesso a tudo</p>
+      <p style="text-align:center;color:var(--suave);text-decoration:line-through;font-size:18px;margin-top:6px">De R$ 297</p>
+      <p class="por">R$ 97</p>
+      <p class="parc">à vista ou 12x de R$ 10,03 no cartão</p>
+      <ul class="inc"><li>Aulas gravadas por nível e por tempo, a partir de 10 minutos</li>
+        <li>Planner com IA, montado na sua rotina</li>
+        <li>Desafio novo todo mês e provinhas com presente surpresa</li>
+        <li>Grupo VIP da turma e suporte</li>
+        <li class="b"><b>Planner SeqY.3</b>, práticas ilustradas em PDF</li>
+        <li class="b"><b>1 semana de aulas ao vivo</b> comigo no Yogaflix</li></ul>
+      <a class="btn ck" href="#">Quero o Acessível Yoga</a>
+      <div class="garantia"><div class="selo">7<br>dias</div><p>Você tem 7 dias de garantia. Se sentir que não é para você, é só pedir o reembolso dentro desse prazo e recebe todo o seu dinheiro de volta.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="eu">
+  <div class="wrap hist">
+    <img src="amanda.jpg" alt="Amanda Moraes">
+    <div>
+      <h2>Eu sou a Amanda Moraes</h2>
+      <p>Pratico yoga desde 2015 e dou aulas desde 2020, com mais de 700 alunas e alunos no Brasil e em Portugal.</p>
+      <p>O yoga me ajudou a atravessar um luto, lidar com a ansiedade e as crises de pânico, ter uma vida mais flexível e me conhecer mais. Foi nesse caminho de autoconhecimento que nasceu também o Reprogr(AME&#8209;SE), o meu curso de reprogramação mental.</p>
+      <p><a href="https://queridagratidao.github.io/reprograme-se/" style="color:var(--ouro-esc);font-weight:700">Conhecer o Reprogr(AME&#8209;SE) →</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 class="t" style="margin-bottom:36px">Dúvidas frequentes</h2>
+    <div class="faq">
+      <details><summary>Como funciona o planner com IA?</summary><p>Você responde algumas perguntas sobre a sua rotina: os dias e o tempo livre que tem. A IA monta o seu plano com a aula de cada dia, no tempo que cabe. Se a rotina mudar, é só refazer.</p></details>
+      <details><summary>Nunca fiz yoga. Consigo?</summary><p>Consegue. As aulas são organizadas por nível e começam do zero. Flexibilidade é consequência da prática, não pré-requisito.</p></details>
+      <details><summary>Tenho pouco tempo. Vale a pena?</summary><p>Vale. Tem aulas a partir de 10 minutos, e o planner encaixa a prática nos momentos livres que você já tem.</p></details>
+      <details><summary>As aulas são ao vivo?</summary><p>O Acessível Yoga é gravado, para você praticar quando quiser. Na compra você ganha 1 semana de aulas ao vivo comigo para experimentar.</p></details>
+      <details><summary>Como recebo o acesso?</summary><p>Pelo e-mail da compra. As aulas ficam na Hotmart, no celular, no computador ou no tablet.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. É só pedir o reembolso dentro desse prazo e recebe todo o seu dinheiro de volta.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="final">
+  <div class="wrap">
+    <h2>Agora é o momento de começar a construir quem você quer ser em 2027.</h2>
+    <p style="margin:-10px auto 28px;max-width:640px">1 ano inteiro de yoga, com mais controle mental, emocional, físico e espiritual, por 12x de R$ 10,03.</p>
+    <a class="btn ck" href="#">Quero o Acessível Yoga</a>
+  </div>
+</section>
+
+<footer><p>Querida Gratidão · Amanda Moraes · @queridagratidaoyoga</p><p>O yoga não substitui tratamento médico ou psicológico.</p></footer>
+<script>
+var CHECKOUT='https://pay.hotmart.com/J104666129D?off=qukbjx40&checkoutMode=10';
+var q=location.search.substring(1);
+document.querySelectorAll('a.ck').forEach(function(a){
+ if(CHECKOUT.indexOf('http')!==0){a.href='#oferta';return;}
+ a.href=CHECKOUT+(q?(CHECKOUT.indexOf('?')>-1?'&':'?')+q:'');a.target='_blank';a.rel='noopener';
+ a.addEventListener('click',function(){if(typeof fbq==='function')fbq('track','InitiateCheckout');});});
+</script>
+</body>
+</html>
