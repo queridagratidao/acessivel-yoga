@@ -113,6 +113,16 @@ body.encerrada .btn.ck{pointer-events:none;opacity:.45}
 #saida li:before{content:"✓";position:absolute;left:4px;color:var(--ouro-esc);font-weight:700}
 #saida .btn{display:block;width:100%}
 #saida .nao{display:inline-block;margin-top:14px;font-size:14px;color:var(--suave);background:none;border:0;text-decoration:underline;cursor:pointer}
+
+#hero .hfoto{display:block;width:100%;max-width:380px;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:22px;margin:40px auto 0;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+@media(min-width:900px){#hero .wrap{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:center;text-align:left}#hero .hfoto{margin:0;max-width:none}#hero h1,#hero .sub{margin-left:0}#hero .nome img{margin:0!important}}
+#depo{background:var(--claro);padding:80px 0;overflow:hidden}
+#depo .car{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:10px 6% 22px;scrollbar-width:none}
+#depo .car::-webkit-scrollbar{display:none}
+#depo .it{scroll-snap-align:center;flex:0 0 270px;border-radius:16px;overflow:hidden;box-shadow:0 8px 26px rgba(0,0,0,.12);background:#fff}
+#depo .it img{display:block;width:100%;height:350px;object-fit:cover}
+#depo .nav{display:flex;justify-content:center;gap:14px;margin-top:10px}
+#depo .nav button{width:46px;height:46px;border-radius:50%;border:0;background:var(--fundo);color:var(--creme);font-size:20px;cursor:pointer}
 </style>
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2827962237501729');fbq('track','PageView');fbq('track','ViewContent',{content_name:'Acessivel Yoga Planner IA',content_category:'curso',value:97,currency:'BRL'});</script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2827962237501729&ev=PageView&noscript=1"></noscript>
@@ -121,12 +131,15 @@ body.encerrada .btn.ck{pointer-events:none;opacity:.45}
 
 <section id="hero">
   <div class="wrap">
+    <div class="htx">
     <p class="marca">Amanda Moraes | Yoga e autoconhecimento</p>
     <p class="nome"><img src="logo-ay-claro.png" alt="Acessível Yoga" style="height:86px;display:block;margin:0 auto"></p>
-    <h1>Comece a construir quem você quer ser <em>em 2027.</em></h1>
+    <h1><em>10 minutos por dia</em> para ter mais qualidade de vida em 2027.</h1>
     <p class="sub">1 ano inteiro de yoga, a partir de 10 minutos por dia, com um planner feito com IA que encaixa a prática nos momentos livres da sua rotina. Mais controle mental, emocional, físico e espiritual, sem mudar o seu dia.</p>
     <a class="btn" href="#oferta">Quero o Acessível Yoga</a>
     <p class="info">1 ano de acesso · 7 dias de garantia</p>
+    </div>
+    <img class="hfoto" src="amanda-arvore.jpg" alt="Amanda Moraes na postura da árvore, sorrindo">
   </div>
 </section>
 
@@ -169,6 +182,15 @@ body.encerrada .btn.ck{pointer-events:none;opacity:.45}
     </div>
     <p class="frase">Mente, corpo, espírito, emoções, ações e relações: tudo é trabalhado dentro do Acessível Yoga.</p>
   </div>
+</section>
+
+<section id="depo">
+  <div class="wrap">
+    <h2 class="t">Veja quem já está na prática</h2>
+    <p class="lead">Algumas alunas que compartilharam a sua jornada comigo. Cada postagem é uma história de constância, coragem e transformação.</p>
+  </div>
+  <div class="car" id="car"><div class="it"><img src="../depo-1.jpg" alt="Depoimento de aluna 1 do Acessível Yoga" loading="lazy"></div><div class="it"><img src="../depo-2.jpg" alt="Depoimento de aluna 2 do Acessível Yoga" loading="lazy"></div><div class="it"><img src="../depo-3.jpg" alt="Depoimento de aluna 3 do Acessível Yoga" loading="lazy"></div><div class="it"><img src="../depo-4.jpg" alt="Depoimento de aluna 4 do Acessível Yoga" loading="lazy"></div><div class="it"><img src="../depo-5.jpg" alt="Depoimento de aluna 5 do Acessível Yoga" loading="lazy"></div><div class="it"><img src="../depo-6.jpg" alt="Depoimento de aluna 6 do Acessível Yoga" loading="lazy"></div><div class="it"><img src="../depo-7.jpg" alt="Depoimento de aluna 7 do Acessível Yoga" loading="lazy"></div><div class="it"><img src="../depo-8.jpg" alt="Depoimento de aluna 8 do Acessível Yoga" loading="lazy"></div><div class="it"><img src="../depo-9.jpg" alt="Depoimento de aluna 9 do Acessível Yoga" loading="lazy"></div><div class="it"><img src="../depo-10.jpg" alt="Depoimento de aluna 10 do Acessível Yoga" loading="lazy"></div><div class="it"><img src="../depo-11.jpg" alt="Depoimento de aluna 11 do Acessível Yoga" loading="lazy"></div><div class="it"><img src="../depo-12.jpg" alt="Depoimento de aluna 12 do Acessível Yoga" loading="lazy"></div><div class="it"><img src="../depo-13.jpg" alt="Depoimento de aluna 13 do Acessível Yoga" loading="lazy"></div><div class="it"><img src="../depo-14.jpg" alt="Depoimento de aluna 14 do Acessível Yoga" loading="lazy"></div></div>
+  <div class="nav"><button aria-label="Anterior" data-d="-1">‹</button><button aria-label="Próximo" data-d="1">›</button></div>
 </section>
 
 <section id="oferta">
@@ -273,6 +295,12 @@ body.encerrada .btn.ck{pointer-events:none;opacity:.45}
   window.addEventListener('popstate',function(){if(!lido()&&!saiu){abre('voltar');try{history.pushState({ay:1},'');}catch(e){}}else{history.back();}});
  }
 })();
+</script>
+<script>
+(function(){var c=document.getElementById('car');if(!c)return;function passo(){var i=c.querySelector('.it');return i?i.offsetWidth+18:290}
+document.querySelectorAll('#depo .nav button').forEach(function(b){b.addEventListener('click',function(){c.scrollBy({left:passo()*(+b.dataset.d),behavior:'smooth'})})});
+var t=setInterval(function(){if(c.scrollLeft+c.clientWidth>=c.scrollWidth-5)c.scrollTo({left:0,behavior:'smooth'});else c.scrollBy({left:passo(),behavior:'smooth'})},4000);
+['touchstart','mouseenter'].forEach(function(ev){c.addEventListener(ev,function(){clearInterval(t)},{passive:true})});})();
 </script>
 <footer><p>Querida Gratidão · Amanda Moraes · @queridagratidaoyoga</p><p>O yoga não substitui tratamento médico ou psicológico.</p></footer>
 <script>
